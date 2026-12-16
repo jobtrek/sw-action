@@ -14,7 +14,7 @@ RUN cargo build --release
 FROM alpine:3.25
 HEALTHCHECK NONE
 COPY --from=build /sw/target/release/sw /usr/local/bin/sw
-RUN apk add --no-cache fd=~10.2.0
+RUN apk add --no-cache fd=~10.5.1
 
 # Set the working directory inside the container.
 WORKDIR /github/workspace
